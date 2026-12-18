@@ -1,2 +1,9 @@
 .idea/
 *.iml
+
+# Private source material (CV versions, LinkedIn export) - never publish
+docs/
+
+# Local-only: planning brief and editor/preview config
+PRODUCT.md
+.claude/

@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Barak Shamailov | Python, Backend &amp; Automation</title>
+    <meta name="description" content="Barak Shamailov: Computer Science graduate with 4 years in software quality and verification at Elbit Systems. Builds Python automation, backend and client-server software. CV, projects and contact details.">
+    <meta name="author" content="Barak Shamailov">
+    <meta name="theme-color" content="#0a0e27">
+    <link rel="canonical" href="https://barakshamailov.github.io/personal-website/">
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Barak Shamailov | Python, Backend &amp; Automation">
+    <meta property="og:description" content="I build software, verify it against strict standards, and automate the manual work in between.">
+    <meta property="og:url" content="https://barakshamailov.github.io/personal-website/">
+    <meta property="og:image" content="https://barakshamailov.github.io/personal-website/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Barak Shamailov | Python, Backend &amp; Automation">
+    <meta name="twitter:description" content="I build software, verify it against strict standards, and automate the manual work in between.">
+    <meta name="twitter:image" content="https://barakshamailov.github.io/personal-website/assets/og-image.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+    <!-- Icon sprite -->
+    <svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+        <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.82-.26.82-.57v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.21.69.82.57A12 12 0 0 0 12 .3"/></symbol>
+        <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></g></symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+        <symbol id="i-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></g></symbol>
+        <symbol id="i-external" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></g></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></g></symbol>
+        <symbol id="i-send" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></g></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+        <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="backdrop" aria-hidden="true">
+        <canvas id="particles-canvas"></canvas>
+    </div>
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="navbar" id="navbar">
+        <nav class="nav-container" aria-label="Main">
+            <a href="#top" class="nav-logo" aria-label="Barak Shamailov, back to top">BS<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a class="nav-cv" href="../assets/Barak_Shamailov_CV.pdf" target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> CV
+            </a>
+            <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+                <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+                <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+            </button>
+        </nav>
+        <div class="mobile-menu" id="mobileMenu" hidden>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+            <a href="../assets/Barak_Shamailov_CV.pdf" target="_blank" rel="noopener" class="mobile-cv">Download CV</a>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- ==================== HERO ==================== -->
+        <section class="hero" id="top" aria-labelledby="hero-name">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h1 class="hero-name" id="hero-name">Barak Shamailov</h1>
+                    <p class="hero-title">I build software, verify it against strict standards, and automate the manual work in between.</p>
+                    <p class="hero-intro">
+                        Computer Science graduate with 4 years in software quality and verification at
+                        <strong>Elbit Systems</strong>. I built a Python tool that cut manual review effort by
+                        <strong>30%</strong> and was adopted across my team, and I now lead the team's AI-powered
+                        internal tools. In my own projects I build backend, client-server and full-stack software.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="../assets/Barak_Shamailov_CV.pdf" class="btn btn-primary" target="_blank" rel="noopener">
+                            <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> View CV
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> Contact me
+                        </a>
+                        <div class="hero-socials">
+                            <a href="https://www.linkedin.com/in/barak-shamailov" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+                                <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+                            </a>
+                            <a href="https://github.com/BarakShamailov" target="_blank" rel="noopener" aria-label="GitHub profile">
+                                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="glance" aria-labelledby="glance-title">
+                    <h2 class="glance-title" id="glance-title">At a glance</h2>
+                    <dl class="glance-list">
+                        <div>
+                            <dt>Current role</dt>
+                            <dd>Software Quality Engineer, Elbit Systems<span>Nov 2022 – present</span></dd>
+                        </div>
+                        <div>
+                            <dt>Leading</dt>
+                            <dd>AI-powered internal tools for the team<span>OpenAI API · GitHub Copilot</span></dd>
+                        </div>
+                        <div>
+                            <dt>Education</dt>
+                            <dd>B.Sc. Computer Science, GPA 85<span>The Open University of Israel</span></dd>
+                        </div>
+                        <div>
+                            <dt>Builds with</dt>
+                            <dd>Python, C++, FastAPI, PostgreSQL, Docker, Linux</dd>
+                        </div>
+                    </dl>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ==================== ABOUT ==================== -->
+        <section id="about" class="section" aria-labelledby="about-title">
+            <div class="container about-grid">
+                <div class="about-text reveal">
+                    <h2 class="section-title" id="about-title">Software, seen from both sides</h2>
+                    <p>
+                        I studied Computer Science and have spent the last four years on the verification side of
+                        mission-critical software at Elbit Systems, working under standards such as DO-178C,
+                        MIL-STD-498 and AS9100. That work taught me how software is specified, reviewed, tested and
+                        released, and where the process tends to break.
+                    </p>
+                    <p>
+                        When work is manual and repetitive, I automate it. My Python validation tool was officially
+                        released and adopted across the team, and I was selected to lead our AI-powered internal
+                        tools. In my own projects I build the systems themselves: encrypted client-server storage,
+                        an authentication protocol, an assembler in C and a full-stack job-search platform.
+                    </p>
+                </div>
+
+                <div class="strengths reveal">
+                    <h3 class="strengths-title">What I bring to a team</h3>
+                    <ul class="strength-list">
+                        <li>
+                            <h4>Programming foundation</h4>
+                            <p>Python, C/C++, Java and JavaScript, with client-server, networking, database and security fundamentals.</p>
+                        </li>
+                        <li>
+                            <h4>Full-lifecycle discipline</h4>
+                            <p>Requirements, verification evidence, process audits and release readiness in a regulated environment.</p>
+                        </li>
+                        <li>
+                            <h4>Automation that gets adopted</h4>
+                            <p>Spotting manual work and replacing it with tools a team actually uses, now including AI-assisted tooling.</p>
+                        </li>
+                        <li>
+                            <h4>Cross-team problem solving</h4>
+                            <p>Daily work with software, hardware and systems R&amp;D teams to investigate and resolve issues.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== EXPERIENCE ==================== -->
+        <section id="experience" class="section" aria-labelledby="experience-title">
+            <div class="container">
+                <header class="section-header reveal">
+                    <h2 class="section-title" id="experience-title">Experience</h2>
+                </header>
+
+                <ol class="timeline">
+                    <li class="timeline-item reveal">
+                        <div class="timeline-meta">
+                            <span class="timeline-date">Nov 2022 – Present</span>
+                            <span class="timeline-place">Elbit Systems</span>
+                        </div>
+                        <article class="role-card">
+                            <header class="role-head">
+                                <h3>Software Quality Engineer</h3>
+                                <p class="role-company">Elbit Systems</p>
+                            </header>
+                            <p class="role-summary">
+                                Software quality and verification for mission-critical platforms in a regulated
+                                engineering environment, working alongside software, hardware and systems R&amp;D teams.
+                            </p>
+
+                            <h4 class="role-subhead">Key contributions</h4>
+                            <ul class="role-highlights">
+                                <li>
+                                    <strong>Automated a manual validation process.</strong>
+                                    Built an internal Python tool that validates test-related artifacts, reducing
+                                    manual review effort by 30%. The tool was officially released and adopted across the team.
+                                </li>
+                                <li>
+                                    <strong>Leading AI-powered internal tools.</strong>
+                                    Selected to lead development of internal tools that use AI-assisted development
+                                    (GitHub Copilot) and OpenAI API integration to automate workflows and modernize existing systems.
+                                </li>
+                            </ul>
+
+                            <h4 class="role-subhead">Responsibilities</h4>
+                            <ul class="role-list">
+                                <li>Analyze software requirements, test evidence and technical documentation against customer requirements, internal procedures and industry standards.</li>
+                                <li>Audit development processes across the full SDLC; identify gaps, investigate issues and escalate risks early.</li>
+                                <li>Resolve quality issues with software, hardware and systems R&amp;D teams to improve reliability and release readiness.</li>
+                                <li>Review and approve lifecycle documents (SDP, SRS, SDD, STD, STR, SVD) as part of verification and release.</li>
+                                <li>Improve quality processes, guidelines, document templates and checklists for consistency and efficiency.</li>
+                            </ul>
+
+                            <ul class="tag-list" aria-label="Standards and tools">
+                                <li>DO-178C</li><li>MIL-STD-498</li><li>AS9100/9115</li><li>SDLC</li>
+                                <li>Python</li><li>Jira</li><li>DOORS</li><li>ALM (Quality Center)</li><li>Confluence</li>
+                            </ul>
+                        </article>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ==================== PROJECTS ==================== -->
+        <section id="projects" class="section" aria-labelledby="projects-title">
+            <div class="container">
+                <header class="section-header reveal">
+                    <h2 class="section-title" id="projects-title">Selected projects</h2>
+                    <p class="section-lede">Systems I designed and built myself, from secure networking to a full-stack platform.</p>
+                </header>
+
+                <article class="project project-featured reveal">
+                    <div class="project-main">
+                        <h3>JobPilot</h3>
+                        <p class="project-type">Personal project · Full-stack</p>
+                        <p class="project-problem">Every job application repeats the same work: finding roles, tailoring the CV, checking it passes ATS filters and tracking status.</p>
+                        <p>A full-stack platform that automates that pipeline: job discovery and matching, AI-powered resume tailoring grounded in verified candidate information, ATS compatibility validation and application tracking.</p>
+                        <ul class="tech-list" aria-label="Technologies">
+                            <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>React</li><li>TypeScript</li><li>Docker</li>
+                        </ul>
+                    </div>
+                    <div class="project-side">
+                        <h4>Engineering highlights</h4>
+                        <ul class="project-points">
+                            <li>Resume tailoring is constrained to verified candidate information instead of free-form generation.</li>
+                            <li>FastAPI backend with PostgreSQL, React/TypeScript frontend, containerized with Docker.</li>
+                            <li>End-to-end flow from discovery to tracking in one system.</li>
+                        </ul>
+                        <p class="project-private">
+                            <svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg> Private repository
+                        </p>
+                    </div>
+                </article>
+
+                <div class="project-grid">
+                    <article class="project reveal">
+                        <h3>Storage Server</h3>
+                        <p class="project-type">Academic project · Networking &amp; security</p>
+                        <p class="project-problem">Store files on a remote server without anything travelling in plaintext, and catch corrupted uploads.</p>
+                        <ul class="project-points">
+                            <li>Python server and C++ client communicating over TCP (Boost).</li>
+                            <li>Asymmetric key exchange, then symmetric file encryption (PyCryptodome / Crypto++).</li>
+                            <li>Checksums compared on both sides, with up to three automatic resends.</li>
+                            <li>Concurrent clients with mutual exclusion; clients and files stored in SQL.</li>
+                        </ul>
+                        <ul class="tech-list" aria-label="Technologies">
+                            <li>Python</li><li>C++</li><li>Boost</li><li>SQL</li><li>Cryptography</li>
+                        </ul>
+                        <a class="project-link" href="https://github.com/BarakShamailov/Storage-Server" target="_blank" rel="noopener">
+                            <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> View code
+                        </a>
+                    </article>
+
+                    <article class="project reveal">
+                        <h3>Kerberos Protocol</h3>
+                        <p class="project-type">Academic project · Security</p>
+                        <p class="project-problem">Authenticate clients to a service without ever sending their password over the network.</p>
+                        <ul class="project-points">
+                            <li>Three Python services: client, authentication server and message server.</li>
+                            <li>Ticket-based authentication with symmetric encryption.</li>
+                            <li>Implemented an offline dictionary attack against the protocol and proposed a mitigation.</li>
+                        </ul>
+                        <ul class="tech-list" aria-label="Technologies">
+                            <li>Python</li><li>Sockets</li><li>PyCryptodome</li>
+                        </ul>
+                        <a class="project-link" href="https://github.com/BarakShamailov/Kerberos-protocol" target="_blank" rel="noopener">
+                            <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> View code
+                        </a>
+                    </article>
+
+                    <article class="project reveal">
+                        <h3>Synchronized Folder</h3>
+                        <p class="project-type">Academic project · Client-server</p>
+                        <p class="project-problem">Share and manage files between multiple users in real time, similar to Dropbox or Google Drive.</p>
+                        <ul class="project-points">
+                            <li>Socket-based Python server with a Tkinter desktop client.</li>
+                            <li>Upload, download, rename, move and delete files and folders across nested directories.</li>
+                        </ul>
+                        <ul class="tech-list" aria-label="Technologies">
+                            <li>Python</li><li>Sockets</li><li>Tkinter</li>
+                        </ul>
+                        <a class="project-link" href="https://github.com/BarakShamailov/Synchronized-Folder-" target="_blank" rel="noopener">
+                            <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> View code
+                        </a>
+                    </article>
+
+                    <article class="project reveal">
+                        <h3>Two-Pass Assembler</h3>
+                        <p class="project-type">Academic project · Systems programming</p>
+                        <p class="project-problem">Translate assembly source for a 32-bit CPU with a 15-instruction set into machine code.</p>
+                        <ul class="project-points">
+                            <li>Written in ANSI C on Linux with a Makefile build.</li>
+                            <li>Two-pass design with symbol table, entry and external references.</li>
+                            <li>Outputs object, entries and externals files. Course grade: 100.</li>
+                        </ul>
+                        <ul class="tech-list" aria-label="Technologies">
+                            <li>C</li><li>Linux</li><li>Make</li>
+                        </ul>
+                        <a class="project-link" href="https://github.com/BarakShamailov/20465-System-Programming-Laboratory-Final-Project" target="_blank" rel="noopener">
+                            <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> View code
+                        </a>
+                    </article>
+                </div>
+
+                <p class="also-built reveal">
+                    Also built: <a href="https://barakshamailov.github.io/bill-splitter" target="_blank" rel="noopener">EasySplit<svg class="icon icon-inline" aria-hidden="true"><use href="#i-external"/></svg></a>,
+                    a browser app that splits shared expenses and minimizes the number of transfers, with no server.
+                    More on <a href="https://github.com/BarakShamailov?tab=repositories" target="_blank" rel="noopener">GitHub<svg class="icon icon-inline" aria-hidden="true"><use href="#i-external"/></svg></a>.
+                </p>
+            </div>
+        </section>
+
+        <!-- ==================== SKILLS ==================== -->
+        <section id="skills" class="section" aria-labelledby="skills-title">
+            <div class="container">
+                <header class="section-header reveal">
+                    <h2 class="section-title" id="skills-title">Technical skills</h2>
+                    <p class="section-lede">Grouped by area. Topics I have studied but not used professionally are marked as studied.</p>
+                </header>
+
+                <dl class="skills-table reveal">
+                    <div class="skills-row">
+                        <dt>Languages</dt>
+                        <dd><ul class="tag-list"><li>Python</li><li>C++</li><li>C</li><li>Java</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li></ul></dd>
+                    </div>
+                    <div class="skills-row">
+                        <dt>Backend &amp; data</dt>
+                        <dd><ul class="tag-list"><li>FastAPI</li><li>Flask</li><li>REST APIs</li><li>PostgreSQL</li><li>SQLite</li></ul></dd>
+                    </div>
+                    <div class="skills-row">
+                        <dt>Systems &amp; networking</dt>
+                        <dd><ul class="tag-list"><li>Linux</li><li>TCP/IP</li><li>Sockets</li><li>Client-server architecture</li><li>Wireshark</li><li>Encryption &amp; authentication</li></ul></dd>
+                    </div>
+                    <div class="skills-row">
+                        <dt>Tools &amp; delivery</dt>
+                        <dd><ul class="tag-list"><li>Git</li><li>Docker</li><li>CI/CD</li><li>Jira</li><li>Confluence</li><li>DOORS</li><li>ALM (Quality Center)</li></ul></dd>
+                    </div>
+                    <div class="skills-row">
+                        <dt>AI-assisted engineering</dt>
+                        <dd><ul class="tag-list"><li>OpenAI API</li><li>GitHub Copilot</li><li class="tag-studied">LLM applications <span>studied</span></li><li class="tag-studied">RAG <span>studied</span></li><li class="tag-studied">AI agents <span>studied</span></li></ul></dd>
+                    </div>
+                    <div class="skills-row">
+                        <dt>Quality &amp; verification</dt>
+                        <dd><ul class="tag-list"><li>Requirements analysis</li><li>Test-evidence review</li><li>SDLC audits</li><li>Release readiness</li><li>DO-178C</li><li>MIL-STD-498</li><li>AS9100</li></ul></dd>
+                    </div>
+                    <div class="skills-row">
+                        <dt>Frontend</dt>
+                        <dd><ul class="tag-list"><li>React</li><li>HTML</li><li>CSS</li></ul></dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- ==================== EDUCATION ==================== -->
+        <section id="education" class="section" aria-labelledby="education-title">
+            <div class="container">
+                <header class="section-header reveal">
+                    <h2 class="section-title" id="education-title">Education &amp; training</h2>
+                </header>
+
+                <div class="edu-list">
+                    <article class="edu-item reveal">
+                        <h3>B.Sc. in Computer Science</h3>
+                        <p class="edu-kind">Academic degree</p>
+                        <p class="edu-meta">The Open University of Israel · 2020–2024 · GPA 85</p>
+                        <p>Algorithms, data structures, operating systems, databases, networking and two cybersecurity courses. Final project in System Programming Laboratory graded 100.</p>
+                    </article>
+                    <article class="edu-item reveal">
+                        <h3>AI Performance Engineering</h3>
+                        <p class="edu-kind">Professional program</p>
+                        <p class="edu-meta">Nebius Academy · Mar–Jul 2026</p>
+                        <p>LLM systems, RAG, AI agents, MLOps and LLM performance engineering. Course badges: MLOps, Performance Engineering.</p>
+                    </article>
+                    <article class="edu-item reveal">
+                        <h3>Practical Engineer, Electrical</h3>
+                        <p class="edu-kind">Diploma</p>
+                        <p class="edu-meta">ORT Colleges · 2011–2013</p>
+                        <p>Electrical engineering foundation and hands-on technical troubleshooting.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== CONTACT ==================== -->
+        <section id="contact" class="section" aria-labelledby="contact-title">
+            <div class="container contact-grid">
+                <div class="contact-info reveal">
+                    <h2 class="section-title" id="contact-title">Let's talk</h2>
+                    <p class="section-lede">
+                        I'm open to software, backend, automation and AI-related engineering roles.
+                        The fastest way to reach me is email or LinkedIn.
+                    </p>
+
+                    <ul class="contact-methods">
+                        <li>
+                            <a href="mailto:baraks91@gmail.com" class="contact-method">
+                                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+                                <span><span class="label">Email</span><span class="value">baraks91@gmail.com</span></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel:+972549848245" class="contact-method">
+                                <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+                                <span><span class="label">Phone</span><span class="value">054-984-8245</span></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/barak-shamailov" target="_blank" rel="noopener" class="contact-method">
+                                <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+                                <span><span class="label">LinkedIn</span><span class="value">in/barak-shamailov</span></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/BarakShamailov" target="_blank" rel="noopener" class="contact-method">
+                                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                                <span><span class="label">GitHub</span><span class="value">BarakShamailov</span></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../assets/Barak_Shamailov_CV.pdf" target="_blank" rel="noopener" class="contact-method">
+                                <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+                                <span><span class="label">CV</span><span class="value">Barak_Shamailov_CV.pdf</span></span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="contact-form-card reveal">
+                    <h3 class="form-title">Send a message</h3>
+                    <form id="contactForm" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name <span aria-hidden="true">*</span></label>
+                                <input type="text" id="name" name="name" autocomplete="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email <span aria-hidden="true">*</span></label>
+                                <input type="email" id="email" name="email" autocomplete="email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="title" placeholder="Role, team or question">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message <span aria-hidden="true">*</span></label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-submit" id="submitBtn">
+                            <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg> <span>Send message</span>
+                        </button>
+                        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="footer-copy">© <span id="year">2026</span> Barak Shamailov</p>
+            <div class="footer-socials">
+                <a href="mailto:baraks91@gmail.com" aria-label="Email">
+                    <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/barak-shamailov" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+                </a>
+                <a href="https://github.com/BarakShamailov" target="_blank" rel="noopener" aria-label="GitHub">
+                    <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
