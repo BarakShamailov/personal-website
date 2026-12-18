@@ -156,7 +156,7 @@ The previous navy/cyan design is preserved in `classic/`.
 
 ## Colors
 - **Graphite ground.**
-  - `graphite-950` is the page; `graphite-850` is for cards; `graphite-800` is for raised callouts inside cards; `graphite-900` is for form fields.
+  - `graphite-950` is the page; `graphite-850` is for cards; `graphite-800` is for raised callouts inside cards.
   - **Galaxy atmosphere** (the user's choice): a soft blue/violet light at the top of the viewport, a 5% noise grain, and a faint nebula of violet and blue clouds along a diagonal band (`--nebula-1..3`, lower in light mode).
   - **Grid:** 56px hairline squares (`--grid-line`, white 3.5% / ink 4%), masked so only the top of the page shows it.
   - **Star field** on a fixed canvas, about 1 star per 8,500px² (at most 170):
@@ -177,7 +177,7 @@ The previous navy/cyan design is preserved in `classic/`.
   - `blue-300` is for accent text: company names, links, kind chips (≥7:1).
   - `blue-500` is for non-text marks only: bullets, nodes, focus borders.
 - **Violet** appears only inside soft light (backdrop, card edge light), never on text or fills.
-- **Green** marks the "Current role" status; **red** marks form errors.
+- **Green** marks the "Current role" status.
 
 ### Light theme
 - Every color is a semantic token in `:root`. `[data-theme="light"]` overrides them, with the same block repeated under `prefers-color-scheme: light` for visitors without JavaScript. Components never hard-code a theme color.
@@ -212,7 +212,7 @@ The previous navy/cyan design is preserved in `classic/`.
 - **Skills:** label/chip rows separated by hairlines.
 - **Education:** three cards.
 - **Volunteering:** a date/role list beside a Languages card.
-- **Contact:** a large email line with a copy button and the contact methods, beside the form card.
+- **Contact:** the title and a short line beside a large email line with a copy button and four contact methods (phone, LinkedIn, GitHub, CV). There is no form: GitHub Pages can't send email without an outside service, and the user chose direct links.
 - **Breakpoints:**
   - 1120px: the nav pill collapses to the menu button.
   - 960px: columns stack, the bento becomes 2 columns and the pipeline turns vertical.

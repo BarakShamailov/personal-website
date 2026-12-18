@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Barak Shamailov | Python, Backend &amp; Automation</title>
+    <title>Barak Shamailov</title>
     <meta name="description" content="Barak Shamailov: Computer Science graduate with 4 years in software quality and verification at Elbit Systems. Builds Python automation, backend and client-server software. CV, projects and contact details.">
     <meta name="author" content="Barak Shamailov">
     <meta name="theme-color" content="#08090d" media="(prefers-color-scheme: dark)">
@@ -48,7 +48,6 @@
         <symbol id="i-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></g></symbol>
         <symbol id="i-external" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></g></symbol>
         <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></g></symbol>
-        <symbol id="i-send" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></g></symbol>
         <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
         <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></g></symbol>
         <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></g></symbol>
@@ -542,13 +541,15 @@
         <!-- ==================== CONTACT ==================== -->
         <section id="contact" class="section" aria-labelledby="contact-title">
             <div class="container contact-grid">
-                <div class="contact-info reveal">
+                <div class="contact-intro reveal">
                     <h2 class="section-title" id="contact-title">Let's talk</h2>
                     <p class="section-lede">
                         I'm open to software, backend, automation and AI-related engineering roles.
                         The fastest way to reach me is email or LinkedIn.
                     </p>
+                </div>
 
+                <div class="contact-links reveal">
                     <div class="email-line">
                         <a href="mailto:baraks91@gmail.com" class="email-big">baraks91@gmail.com</a>
                         <button type="button" class="copy-btn" id="copyEmail" data-email="baraks91@gmail.com">
@@ -584,34 +585,6 @@
                         </li>
                     </ul>
                 </div>
-
-                <div class="contact-form-card card reveal">
-                    <h3 class="form-title">Send a message</h3>
-                    <form id="contactForm" novalidate>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="name">Name <span aria-hidden="true">*</span></label>
-                                <input type="text" id="name" name="name" autocomplete="name" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="email">Email <span aria-hidden="true">*</span></label>
-                                <input type="email" id="email" name="email" autocomplete="email" required>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <label for="subject">Subject</label>
-                            <input type="text" id="subject" name="title" placeholder="Role, team or question">
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message <span aria-hidden="true">*</span></label>
-                            <textarea id="message" name="message" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary form-submit" id="submitBtn">
-                            <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg> <span>Send message</span>
-                        </button>
-                        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-                    </form>
-                </div>
             </div>
         </section>
     </main>
@@ -634,7 +607,6 @@
         </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js" defer></script>
     <script src="script.js" defer></script>
 </body>
 </html>

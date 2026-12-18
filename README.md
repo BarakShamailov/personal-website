@@ -10,7 +10,7 @@ Static HTML, CSS and JavaScript with no build step, deployed on GitHub Pages.
 ```
 index.html      page content (all sections)
 style.css       design tokens and styles
-script.js       navigation, scroll reveal, pipeline animation control, contact form (EmailJS)
+script.js       navigation, theme toggle, scroll reveal, pipeline animation, star field, copy-email
 assets/         CV PDF, favicon, social sharing image (1200x630)
 classic/        the previous design (navy + cyan), kept so it can be restored
 DESIGN.md       design system reference (colors, type, spacing, components)
@@ -46,7 +46,6 @@ All content is plain HTML in `index.html`. When the CV changes:
 
 - HTML, CSS (custom properties, grid) and vanilla JavaScript
 - Google Fonts: Geist and Geist Mono
-- EmailJS for the contact form
 - Inline SVG icons; no icon font or framework
 - Dark and light themes: follows the system setting, with a toggle in the header that remembers the choice
 - Respects `prefers-reduced-motion`; keyboard-accessible navigation; semantic landmarks
